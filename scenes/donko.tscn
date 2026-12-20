@@ -1,0 +1,38 @@
+[gd_scene format=3 uid="uid://cc0sixtxidx8j"]
+
+[ext_resource type="Script" uid="uid://cy06iuaixc844" path="res://scenes/donko.gd" id="1_usc18"]
+[ext_resource type="Texture2D" uid="uid://csi0gly5h44kq" path="res://assets/drum.png" id="2_usc18"]
+[ext_resource type="Texture2D" uid="uid://bcxepj8mdek3q" path="res://assets/ka_1.png" id="3_cymhi"]
+[ext_resource type="Texture2D" uid="uid://stb8abkt7xpi" path="res://assets/ka_2.png" id="4_fie11"]
+[ext_resource type="Texture2D" uid="uid://crwnt2teng42f" path="res://assets/don_1.png" id="5_lf2w1"]
+[ext_resource type="Texture2D" uid="uid://c0rrawvfijhjn" path="res://assets/don_2.png" id="6_lcbqg"]
+
+[sub_resource type="CircleShape2D" id="CircleShape2D_mudv5"]
+
+[node name="donko" type="Node2D" unique_id=1498069345]
+script = ExtResource("1_usc18")
+
+[node name="Area2D" type="Area2D" parent="." unique_id=411351031]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="Area2D" unique_id=502345742]
+scale = Vector2(6.5, 6.5)
+shape = SubResource("CircleShape2D_mudv5")
+
+[node name="drum" type="Sprite2D" parent="." unique_id=135652671]
+texture = ExtResource("2_usc18")
+
+[node name="ka_1" type="Sprite2D" parent="." unique_id=117143555]
+visible = false
+texture = ExtResource("3_cymhi")
+
+[node name="ka_2" type="Sprite2D" parent="." unique_id=264426524]
+visible = false
+texture = ExtResource("4_fie11")
+
+[node name="don_1" type="Sprite2D" parent="." unique_id=786784768]
+visible = false
+texture = ExtResource("5_lf2w1")
+
+[node name="don_2" type="Sprite2D" parent="." unique_id=1430079394]
+visible = false
+texture = ExtResource("6_lcbqg")
